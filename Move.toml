@@ -1,0 +1,15 @@
+[package]
+name = "HelloWorld"
+version = "1.0.0"
+authors = []
+
+[addresses]
+MyModule="0xb15595f18dbbf94031ac9e094fe4f6a51803c55b3121974ee0d7f7d78d2be48d"
+[dev-addresses]
+
+[dependencies.AptosFramework]
+git = "https://github.com/aptos-labs/aptos-framework.git"
+rev = "devnet"
+subdir = "aptos-framework"
+
+[dev-dependencies]
